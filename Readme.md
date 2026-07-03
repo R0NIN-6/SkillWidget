@@ -6,14 +6,17 @@
 
 1. Enable the `CustomSkillWidget` plugin.
 2. Add `USkillWidgetComponent` to your player character, pawn, or player controller.
+![Plugin setup](/Images/Components1.png)
 3. Assign your Enhanced Input action to `IA_SkillWidget` on the component.
+![Plugin setup](/Images/Components2.png)
 4. Make sure the input action is included in a mapping context that is added to the local player.
+![Plugin setup](/Images/IMC1.png)
 5. Optionally assign a custom `SkillWidgetClass`; if left blank, the plugin uses the built-in C++ fallback widget.
 
 ### Default Configuration
 
 Default values are configured in **Project Settings > Custom Skill Widget**.
-
+![Project Settings](ProjectSettings.png)
 The default config controls:
 
 - Total duration
